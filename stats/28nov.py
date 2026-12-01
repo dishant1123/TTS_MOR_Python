@@ -24,7 +24,7 @@ step :1  create the data set
 })
 step :2  calculate the mean 
 	
-	mean_of_revenue = df['revenue'].mean()
+	mean_of_revenue = df['revenue'].mean()  /  np.mean(revenue)
 	print("mean of  revenue is  : ",mean_of_revenue)
 	population_mean =50000 
 
@@ -42,3 +42,13 @@ step :5  Hypothesis decision
 	else :
 		print()	
 """
+
+import  pandas as pd 
+from scipy.stats import ttest_1samp
+
+df = pd.DataFrame(
+   {
+       "revenue" : [48000,52000,51000,49000,53000,55000,47000,52000,54000,51000]
+   } 
+)
+print(df)
