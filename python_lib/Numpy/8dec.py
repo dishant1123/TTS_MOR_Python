@@ -117,4 +117,4 @@ arr3 = np.array([
     [4,5,99,100],
     [7,8,9,34]
 ])
-print(arr3.shape)
+print(arr3.shape) # 4 row   3 col 
