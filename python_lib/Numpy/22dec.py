@@ -1,4 +1,5 @@
 import  numpy  as np  
+import  random 
 
 # append ,unique  , delete ,insert 
 
@@ -52,5 +53,11 @@ print("copy",arr1)
 """
 # where : condition ---->return index  of array  
 
-arr=np.array([10,20,30,40,50])
+"""arr=np.array([10,20,30,40,50])
 print(np.where(arr>20))
+"""
+
+np.random.seed(40)
+arr =np.random.randint(low=-10,high=10,size=(3,4))
+
+print(arr)
